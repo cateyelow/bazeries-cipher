@@ -1,5 +1,8 @@
 # bazeries-cipher
 
+[![test](https://github.com/cateyelow/bazeries-cipher/actions/workflows/test.yml/badge.svg)](https://github.com/cateyelow/bazeries-cipher/actions/workflows/test.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
 A tiny, dependency-free TypeScript implementation of the **Bazeries cipher** —
 Étienne Bazeries' (1846–1931) two-stage *product cipher* combining a digit-keyed
 transposition with a keyed substitution, all driven by a single secret **number**.
