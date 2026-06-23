@@ -11,6 +11,11 @@ Powers the free, in-browser decoder at
 **[Text Machine → Bazeries cipher](https://textmachine.org/en/text-tools/bazeries-cipher)**
 — paste a number key and ciphertext, decode instantly, nothing leaves your browser.
 
+> 🔎 Not sure your ciphertext is even Bazeries? Run it through the
+> [**Cipher Identifier**](https://textmachine.org/en/text-tools/cipher-identifier) first —
+> it fingerprints unknown ciphertext (frequency, Index of Coincidence, χ² tests) and
+> points you to the right decoder.
+
 ## Install
 
 ```bash
@@ -81,4 +86,4 @@ Pins the canonical `DCODE/23 → DLSLO` vector, the longer
 ## License
 
 MIT — see [LICENSE](LICENSE). Part of the [Text Machine](https://textmachine.org/)
-collection of free, privacy-first text tools (28 classical ciphers and counting).
+collection of free, privacy-first text tools (31 classical ciphers and counting).
